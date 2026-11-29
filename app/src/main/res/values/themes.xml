@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.BadmintonVisionAI" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#061014</item>
+        <item name="android:navigationBarColor">#061014</item>
+    </style>
+</resources>
